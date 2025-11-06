@@ -1,9 +1,12 @@
-import CounterApp from "./CounterApp"
+import React from "react"
+import Navber from "./component/Navber"
+import Slider from "./component/Slider"
 function App() {
 
   return (
     <>
-    <CounterApp/>
+    <Navber></Navber>
+    <Slider></Slider>
     </>
   )
 }
